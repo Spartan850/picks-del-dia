@@ -1,0 +1,6 @@
+{
+  "functions": {
+    "api/analisis.js": { "maxDuration": 120 },
+    "api/odds.js": { "maxDuration": 30 }
+  }
+}
